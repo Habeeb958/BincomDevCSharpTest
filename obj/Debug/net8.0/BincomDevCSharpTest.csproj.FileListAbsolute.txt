@@ -1,0 +1,14 @@
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\bin\Debug\net8.0\BincomDevCSharpTest.exe
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\bin\Debug\net8.0\BincomDevCSharpTest.deps.json
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\bin\Debug\net8.0\BincomDevCSharpTest.runtimeconfig.json
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\bin\Debug\net8.0\BincomDevCSharpTest.dll
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\bin\Debug\net8.0\BincomDevCSharpTest.pdb
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.AssemblyInfoInputs.cache
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.AssemblyInfo.cs
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.csproj.CoreCompileInputs.cache
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.dll
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\refint\BincomDevCSharpTest.dll
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.pdb
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\BincomDevCSharpTest.genruntimeconfig.cache
+C:\Users\akore\OneDrive\Desktop\BincomDevCSharpTest\BincomDevCSharpTest\obj\Debug\net8.0\ref\BincomDevCSharpTest.dll
